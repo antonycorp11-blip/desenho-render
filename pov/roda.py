@@ -16,6 +16,7 @@ class Q(BaseHTTPRequestHandler):
         b=s.rfile.read(int(s.headers.get("Content-Length") or 0))
         if s.path.startswith("/p/"): open(A+"/prova/"+s.path[3:]+".jpg","wb").write(b); n[0]+=1
         elif s.path.startswith("/png/"): open(A+"/pag/"+s.path[5:]+".png","wb").write(b); n[0]+=1
+        elif s.path.startswith("/json/"): open(A+"/"+s.path[6:]+".json","wb").write(b); n[0]+=1
         elif s.path=="/v": ff.stdin.write(b); n[0]+=1
         elif s.path=="/diz": print(b.decode()[:1500],flush=True)
         elif s.path=="/erro": print("ERRO",b.decode()[:1500],flush=True); ok[0]=0

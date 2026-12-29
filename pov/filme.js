@@ -10,7 +10,7 @@ export function em(t){let q=Q.find(p=>t<p.b)||Q[Q.length-1];const s=q.s,x=q.x,u=
  if(s.claro){p.lz=1.25;p.ex=1.15}
  if(s.semsacos){const f0=s.faz;p.faz=(l,u,tl,t)=>{for(const k in l.sacos)l.sacos[k].visible=false}}else if(s.l=='padaria'){const no=J[x.k]?.[0]||1;p.faz=(l)=>{for(const k in l.sacos)l.sacos[k].visible=true;const ab=x.k=='i10'&&q.i==1;l.fone.visible=!ab}}
  // telefone fora do gancho na mão
- const h={a:0};const ln=t-x.ini,R=cl((t-x.ini)/(x.fim-x.ini));const j=J[x.k];if(j){h.a=1;h.noite=j[0];h.hora=j[1];let hb=j[2];if(j[3]){const dt=(R-j[4])*(x.fim-x.ini);if(dt>=0){hb=j[3];const k=Math.exp(-dt*2.2);if(j[3]<j[2])h.cai=k;else h.sobe=k}}h.hab=hb}
+ const h={a:0};const ln=t-x.ini,R=cl((t-x.ini)/(x.fim-x.ini));const j=J[x.k];if(j){h.a=1;h.noite=j[0];h.hora=s.hora??j[1];let hb=j[2];if(j[3]){const dt=(R-j[4])*(x.fim-x.ini);if(dt>=0){hb=j[3];const k=Math.exp(-dt*2.2);if(j[3]<j[2])h.cai=k;else h.sobe=k}}h.hab=hb}
  if(t<x.fim+.12&&t>=x.ini)h.leg=leg(x,t);const qm=QUEM[x.k[0]];if(qm&&/^[XLTY]\d/.test(x.k)){h.quem=qm;h.lc='#ffe9c2'}
  if(s.obj){const a=cl((tl-.3)/.35)*cl((q.b-t)/.3);h.obj={t:s.obj,a}}
  if(s.esc){const d=Math.min(3.6,(q.b-q.a)*.92),a0=(q.b-q.a)-d,z=tl-a0;if(z>0)h.esc={t:s.esc[0],o:[s.esc[1],s.esc[2]],k:s.esc[3],a:cl(z/.25)*cl((q.b-t)/.2),u:z/d}}

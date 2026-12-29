@@ -19,7 +19,7 @@ export const barro=(()=>{const m=new THREE.MeshStandardMaterial({vertexColors:tr
  {float f=pow(1.-clamp(dot(normal,normalize(vViewPosition)),0.,1.),3.);outgoingLight+=outgoingLight*f*(T<.5?.45:T<1.5?.7:.55);if(T<.5)outgoingLight*=vec3(1.05,.985,.95);}
  #include <opaque_fragment>`)};return m})();
 const LISO={};const liso=(c,r=.5,o={})=>LISO[c+r+JSON.stringify(o)]||(LISO[c+r+JSON.stringify(o)]=new THREE.MeshStandardMaterial({color:c,roughness:r,...o}));
-function texOlho(cor){const c=document.createElement('canvas');c.width=512;c.height=256;const x=c.getContext('2d');x.fillStyle='#ded5c8';x.fillRect(0,0,512,256);const cx=128,cy=128; // frente da esfera
+function texOlho(cor){const c=document.createElement('canvas');c.width=512;c.height=256;const x=c.getContext('2d');x.fillStyle='#cbc1b3';x.fillRect(0,0,512,256);const cx=128,cy=128; // frente da esfera
  for(let i=0;i<26;i++){const a=i/26*6.28;x.strokeStyle='rgba(170,60,50,.16)';x.lineWidth=1;x.beginPath();x.moveTo(cx+Math.cos(a)*78,cy+Math.sin(a)*78);x.lineTo(cx+Math.cos(a+.2)*48,cy+Math.sin(a+.2)*48);x.stroke()}
  const g=x.createRadialGradient(cx,cy,4,cx,cy,37);g.addColorStop(0,cor);g.addColorStop(.72,cor);g.addColorStop(1,'#120b08');x.fillStyle=g;x.beginPath();x.arc(cx,cy,37,0,7);x.fill();for(let i=0;i<60;i++){const a=i/60*6.28;x.strokeStyle=i%2?'rgba(255,225,180,.22)':'rgba(0,0,0,.25)';x.lineWidth=1.3;x.beginPath();x.moveTo(cx+Math.cos(a)*17,cy+Math.sin(a)*17);x.lineTo(cx+Math.cos(a)*34,cy+Math.sin(a)*34);x.stroke()}
  x.fillStyle='#050304';x.beginPath();x.arc(cx,cy,16.5,0,7);x.fill();const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return t}

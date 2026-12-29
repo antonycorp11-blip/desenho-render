@@ -64,6 +64,10 @@ def paes():
     s=Barro([-.08,-.01,-.13],[.08,.05,.20],.0040); s.caps([0,.010,-.045],[0,.010,.105],.048,.052); s.corta([0,1,0],.022); s.corta([0,-1,0],0); l=Barro([-.06,.03,-.02],[.06,.13,.14],.0030)
     for i in range(5): y,z=.066+.011*i,.082-.020*i; l.caps([-.022,y,z],[.022,y+.002,z],.0036)
     grava("tenis",[(b,"#2f5fa8",3,None,None),(s,"#ece6da",6,None,None),(l,"#f4efe4",3,None,None)])
+def fone():
+    b=Barro([-.05,-.06,-.14],[.05,.06,.14],.0034); b.caps([0,.012,-.085],[0,.012,.085],.0165,k=.0); b.elip([0,-.006,-.098],[.031,.024,.030],.012); b.elip([0,-.006,.098],[.031,.024,.030],.012); b.corta([0,-1,0],.026); grava('fone',[(b,'#7a1f1a',7,None,None)])
 if __name__=="__main__":
     if "maos" in sys.argv or len(sys.argv)<2: maos()
     if len(sys.argv)<2: paes()
+
+    fone()

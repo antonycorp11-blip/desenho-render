@@ -14,5 +14,5 @@ await pag('festa',720,1000,x=>{L(x,0,'O SEU NOME ACORDA VOCÊ',{t:42,c:V});const
 const N='Adão Alice Antônio Aurora Beto Bia Célio Cida Ciro Dirce Dora Elza Fábio Gil Hugo Inês Iara Ivo Jorge José Joana Lia Lúcia Mara Marta Mauro Nair Neide Olavo Otávio Raul Renato Rosa Ruth Samuel Sara Tânia Téo Tito Valter Vera Zeca'.split(' ');
 await pag('lista',720,1000,x=>{L(x,0,'LISTA DO PÃO',{t:52,c:V});N.slice(0,28).forEach((n,i)=>L(x,1+i%14,n,{t:42,x:110+(i>13?300:0)}))});
 await pag('lista2',720,1000,x=>{L(x,0,'LISTA DO PÃO',{t:52,c:V});N.slice(28).forEach((n,i)=>L(x,1+i,n,{t:42}));L(x,16,'total: 411',{t:56,c:V,x:330})});
-await pag('recado',1024,640,x=>{x.fillStyle='#000';x.textAlign='center';x.font=`700 104px ${Fm}`;['Escreve o seu nome','aqui embaixo.','Rápido.'].forEach((t,i)=>{x.save();x.translate(512,180+i*180);x.rotate((i-1)*.012);x.lineWidth=10;x.strokeStyle='#000';x.strokeText(t,0,0);x.fillText(t,0,0);x.restore()})});
+await pag('recado',1024,640,x=>{x.fillStyle='#000';x.textAlign='center';x.font=`700 86px ${Fm}`;['Escreve o seu nome','aqui embaixo.','Rápido.'].forEach((t,i)=>{x.save();x.translate(512,180+i*180);x.rotate((i-1)*.012);x.lineWidth=10;x.strokeStyle='#000';x.strokeText(t,0,0);x.fillText(t,0,0);x.restore()})});
 }catch(e){await post('/erro',String(e.stack))}await post('/fim','')</script>
