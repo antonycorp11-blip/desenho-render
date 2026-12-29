@@ -1,1 +1,716 @@
-[{"k": "a1", "ini": 0, "fim": 5.277, "t": "Ontem, esta cidade tinha quatrocentos e doze habitantes. Hoje tem quatrocentos e onze.", "ate": 5.727}, {"k": "a2", "ini": 5.727, "fim": 8.523, "t": "E ninguém percebeu. Nem o marido dela.", "ate": 8.973}, {"k": "a3", "ini": 8.973, "fim": 17.586, "t": "Toda noite, às três e trinta e três, uma pessoa some. Some da cama, some das fotos, some da cabeça de todo mundo.", "ate": 18.036}, {"k": "a4", "ini": 18.036, "fim": 19.377, "t": "Menos da sua.", "ate": 19.827}, {"k": "a5", "ini": 19.827, "fim": 26.986, "t": "E daqui a vinte noites, você vai encontrar duas escovas de dente no seu banheiro. E você mora sozinho.", "ate": 27.436}, {"k": "a6", "ini": 27.436, "fim": 31.686, "t": "Mas pra entender essa escova, você precisa voltar pra primeira noite.", "ate": 32.136}, {"k": "b1", "ini": 32.136, "fim": 40.386, "t": "Noite um. Você é o padeiro de uma cidade pequena, dessas que têm uma placa na entrada com o número de habitantes.", "ate": 40.836}, {"k": "b2", "ini": 40.836, "fim": 51.268, "t": "Seu trabalho é ficar acordado enquanto todo mundo dorme. Às três e meia, o forno está quente, a rua está vazia, e você separa os pães por nome.", "ate": 51.718}, {"k": "b3", "ini": 51.718, "fim": 57.423, "t": "Três e trinta e três. A lâmpada pisca uma vez. O rádio chia. E passa.", "ate": 57.873}, {"k": "b4", "ini": 57.873, "fim": 65.032, "t": "De manhã, sobra um pão. É o da dona Cida, que vem às sete em ponto há trinta anos.", "ate": 65.482}, {"k": "b5", "ini": 65.482, "fim": 73.005, "t": "Você vai até a casa dela. O marido abre a porta, de pijama, e você pergunta se ela está bem.", "ate": 73.455}, {"k": "X1", "ini": 73.455, "fim": 74.432, "t": "Que Cida?", "ate": 74.882}, {"k": "b6", "ini": 74.882, "fim": 83.495, "t": "Ele não está brincando. Atrás dele, na parede, tem a foto do casamento. Ele está de terno, sorrindo, de braço dado com ninguém.", "ate": 83.945}, {"k": "b7", "ini": 83.945, "fim": 92.559, "t": "E na saída da cidade, a placa diz quatrocentos e onze. A tinta está seca. Está velha. Como se sempre tivesse sido assim.", "ate": 93.009}, {"k": "c1", "ini": 93.009, "fim": 100.895, "t": "Noite dois. Três e trinta e três, a lâmpada pisca. De manhã sobra outro pão. É o do Jorge, o carteiro.", "ate": 101.345}, {"k": "c2", "ini": 101.345, "fim": 107.414, "t": "As cartas estão espalhadas no chão da praça, e as pessoas desviam delas sem perguntar nada.", "ate": 107.864}, {"k": "c3", "ini": 107.864, "fim": 118.295, "t": "Noite três, o Valter, da loja de ferragens. Noite quatro, a professora Inês, e trinta crianças sentam na frente de um quadro vazio, achando que sempre foi assim.", "ate": 118.745}, {"k": "c4", "ini": 118.745, "fim": 130.632, "t": "Você vai na delegacia. O delegado anota tudo, com o seu nome completo, e a partir desse dia passa na padaria toda tarde, só pra ver se você está bem da cabeça.", "ate": 131.082}, {"k": "c5", "ini": 131.082, "fim": 134.968, "t": "E faz uma pergunta. Há quantas noites você não dorme?", "ate": 135.418}, {"k": "c6", "ini": 135.418, "fim": 143.305, "t": "É aí que você entende. Você é a única pessoa da cidade que está acordada às três e trinta e três.", "ate": 143.755}, {"k": "c7", "ini": 143.755, "fim": 154.186, "t": "Faz sentido, de um jeito horrível. É dormindo que o cérebro arruma a memória. Ele repassa o dia, guarda o que importa, e deixa o resto ir embora.", "ate": 154.636}, {"k": "c8", "ini": 154.636, "fim": 157.068, "t": "Alguém aprendeu a mexer nessa gaveta.", "ate": 157.518}, {"k": "c9", "ini": 157.518, "fim": 164.314, "t": "Então a regra número um é simples. Nunca, em hipótese nenhuma, durma às três e trinta e três.", "ate": 164.764}, {"k": "c10", "ini": 164.764, "fim": 175.559, "t": "E a regra número dois é desconfiar de você mesmo. Você pega um caderno de encomendas e escreve o nome de cada pessoa que sumiu. À mão, com caneta.", "ate": 176.009}, {"k": "c11", "ini": 176.009, "fim": 183.532, "t": "Na manhã seguinte, você mostra a página pro delegado. Ele olha, vira a folha, e diz que está em branco.", "ate": 183.982}, {"k": "c12", "ini": 183.982, "fim": 186.777, "t": "Mas você lê. Cida. Jorge. Valter. Inês.", "ate": 187.227}, {"k": "c13", "ini": 187.227, "fim": 195.841, "t": "E na quinta noite, às três e trinta e cinco, alguém bate no vidro da padaria. Do lado de fora tem uma criança.", "ate": 196.291}, {"k": "d1", "ini": 196.291, "fim": 203.086, "t": "Ela tem oito anos, está de pijama e bota de chuva, e segura um caderno igual ao seu.", "ate": 203.536}, {"k": "L1", "ini": 203.536, "fim": 205.241, "t": "Você também lembra, né?", "ate": 205.691}, {"k": "d2", "ini": 205.691, "fim": 216.85, "t": "O nome dela é Lia. Ela tem medo de dormir, então passa a noite acordada embaixo da coberta, com uma lanterna. E foi assim que ela viu a vizinha sumir.", "ate": 217.3}, {"k": "L2", "ini": 217.3, "fim": 221.186, "t": "Não faz barulho nenhum. É igual quando apaga a televisão.", "ate": 221.636}, {"k": "d3", "ini": 221.636, "fim": 234.25, "t": "A partir dessa noite, vocês são dois. Ela conta as janelas da rua de cima, você conta as da rua de baixo, e de manhã vocês comparam na mesa da padaria, com pão quente.", "ate": 234.7}, {"k": "d4", "ini": 234.7, "fim": 243.314, "t": "Noite nove. Quatrocentos e três habitantes. O ônibus não passa mais, porque o Renato, o motorista, sumiu. E ninguém lembra que existia ônibus.", "ate": 243.764}, {"k": "d5", "ini": 243.764, "fim": 251.65, "t": "Noite onze. A farmácia está aberta, acesa, sem ninguém dentro, e as pessoas passam na frente como se fosse uma parede.", "ate": 252.1}, {"k": "d6", "ini": 252.1, "fim": 259.986, "t": "É isso que mais assusta. Não é o sumiço. É como a cidade se fecha em volta do buraco, igual água.", "ate": 260.436}, {"k": "d7", "ini": 260.436, "fim": 275.232, "t": "E você está cansado. Em mil novecentos e sessenta e quatro, um estudante americano ficou onze dias sem dormir. No fim, pediram pra ele fazer uma conta de cabeça, e no meio da conta ele esqueceu o que estava fazendo.", "ate": 275.682}, {"k": "d8", "ini": 275.682, "fim": 282.841, "t": "Você não precisa chegar nisso. Você dorme de tarde, com dois despertadores. Só não pode dormir na hora errada.", "ate": 283.291}, {"k": "d9", "ini": 283.291, "fim": 291.541, "t": "Porque existe uma coisa chamada microssono. O cérebro desliga por uns segundos, às vezes de olho aberto, e você nem fica sabendo.", "ate": 291.991}, {"k": "d10", "ini": 291.991, "fim": 295.877, "t": "E às três e trinta e três, uns segundos bastam.", "ate": 296.327}, {"k": "e1", "ini": 296.327, "fim": 305.305, "t": "Noite vinte. Trezentos e noventa e dois habitantes. Está chovendo, o forno está quente, e você senta num saco de farinha. Só um minuto.", "ate": 305.755}, {"k": "e2", "ini": 305.755, "fim": 311.459, "t": "A lâmpada pisca. Você abre o olho. O relógio marca três e trinta e quatro.", "ate": 311.909}, {"k": "e3", "ini": 311.909, "fim": 318.705, "t": "Você levanta num pulo e confere o caderno. Cida, Jorge, Valter, Inês. Você lembra de todos. Passou raspando.", "ate": 319.155}, {"k": "e4", "ini": 319.155, "fim": 324.132, "t": "De manhã você volta pra casa, aliviado, vai escovar os dentes, e para.", "ate": 324.582}, {"k": "e5", "ini": 324.582, "fim": 326.65, "t": "Tem duas escovas no copo.", "ate": 327.1}, {"k": "e6", "ini": 327.1, "fim": 331.35, "t": "Você mora sozinho. Você sempre morou sozinho. Você tem certeza disso.", "ate": 331.8}, {"k": "e7", "ini": 331.8, "fim": 341.141, "t": "Na cozinha, duas canecas, uma ainda com café. No corredor, uma porta que você jura que é um armário. Você abre, e é um quarto.", "ate": 341.591}, {"k": "e8", "ini": 341.591, "fim": 352.023, "t": "Tem uma cama desfeita, um tênis menor que o seu, e um violão com uma corda faltando. E você não sente nada. É o quarto de um desconhecido.", "ate": 352.473}, {"k": "e9", "ini": 352.473, "fim": 359.632, "t": "Aí você abre o caderno na última página. A letra é sua. E a tinta ainda mancha o dedo.", "ate": 360.082}, {"k": "e10", "ini": 360.082, "fim": 362.15, "t": "Téo. Seu irmão. Não esquece.", "ate": 362.6}, {"k": "e11", "ini": 362.6, "fim": 365.759, "t": "Você lê três vezes. Você não tem irmão.", "ate": 366.209}, {"k": "e12", "ini": 366.209, "fim": 372.277, "t": "Se isso te deu um frio na barriga, se inscreve no canal, porque agora ficou pessoal.", "ate": 372.727}, {"k": "f1", "ini": 372.727, "fim": 384.614, "t": "Noite vinte e um. Você abre o caderno na mesa e faz o que devia ter feito desde o começo. Para de perguntar quem sumiu, e começa a perguntar por que eles.", "ate": 385.064}, {"k": "f2", "ini": 385.064, "fim": 395.495, "t": "A dona Cida e o marido não se falavam fazia uma semana, por causa de uma torneira. O Jorge entregava carta pra cidade inteira, e nunca recebia nenhuma.", "ate": 395.945}, {"k": "f3", "ini": 395.945, "fim": 405.286, "t": "A professora Inês faltou dois dias, e ninguém ligou pra saber. O motorista ouvia bom dia o dia inteiro, mas ninguém dizia bom dia, Renato.", "ate": 405.736}, {"k": "f4", "ini": 405.736, "fim": 408.532, "t": "E a Lia entende antes de você.", "ate": 408.982}, {"k": "L3", "ini": 408.982, "fim": 413.595, "t": "Ninguém falou o nome deles. No dia que eles sumiram, ninguém falou.", "ate": 414.045}, {"k": "f5", "ini": 414.045, "fim": 421.205, "t": "É isso. Não é sorteio. Toda noite some alguém que passou o dia inteiro sem ouvir o próprio nome.", "ate": 421.655}, {"k": "f6", "ini": 421.655, "fim": 437.905, "t": "E o nosso nome mexe com a gente de verdade. No meio de uma festa barulhenta, com todo mundo falando junto, muita gente escuta quando alguém diz o seu nome lá do outro lado. Uma parte do cérebro nunca para de esperar por ele.", "ate": 438.355}, {"k": "f7", "ini": 438.355, "fim": 442.968, "t": "Então você volta pra última página do caderno, e a conta chega.", "ate": 443.418}, {"k": "f8", "ini": 443.418, "fim": 450.941, "t": "Vinte noites tentando salvar uma cidade inteira. E no dia em que o Téo sumiu, você não falou com ele.", "ate": 451.391}, {"k": "g1", "ini": 451.391, "fim": 460.732, "t": "Noite vinte e dois. Você e a Lia pegam a lista da padaria. Ela tem o nome da cidade inteira, porque todo mundo compra pão.", "ate": 461.182}, {"k": "g2", "ini": 461.182, "fim": 469.432, "t": "Na torre da praça tem um alto-falante velho, de avisar festa. Você liga, e ele dá um apito que acorda até cachorro.", "ate": 469.882}, {"k": "g3", "ini": 469.882, "fim": 474.859, "t": "E vocês leem. Um por um. Adão. Alice. Antônio. Trezentos e noventa nomes.", "ate": 475.309}, {"k": "g4", "ini": 475.309, "fim": 483.559, "t": "As pessoas saem na janela achando que vocês enlouqueceram. Mas cada uma delas, sem perceber, levanta a cabeça na hora do seu.", "ate": 484.009}, {"k": "g5", "ini": 484.009, "fim": 488.623, "t": "Três e trinta e três. A lâmpada pisca. Você prende a respiração.", "ate": 489.073}, {"k": "g6", "ini": 489.073, "fim": 490.05, "t": "Ninguém some.", "ate": 490.5}, {"k": "g7", "ini": 490.5, "fim": 498.023, "t": "De manhã, pela primeira vez em três semanas, não sobra pão. A placa continua em trezentos e noventa e um.", "ate": 498.473}, {"k": "g8", "ini": 498.473, "fim": 502.359, "t": "E aí a Lia faz a pergunta que muda tudo.", "ate": 502.809}, {"k": "L4", "ini": 502.809, "fim": 506.695, "t": "E se a gente ler os nomes do caderno também?", "ate": 507.145}, {"k": "g9", "ini": 507.145, "fim": 515.395, "t": "Noite vinte e três. Três e trinta e dois. Rua vazia, alto-falante ligado, e você lê a primeira linha do caderno. Cida.", "ate": 515.845}, {"k": "g10", "ini": 515.845, "fim": 516.459, "t": "Nada.", "ate": 516.909}, {"k": "g11", "ini": 516.909, "fim": 524.068, "t": "Cida, que vem às sete em ponto. Que pede o pão mais queimadinho, e finge que é pro marido.", "ate": 524.518}, {"k": "g12", "ini": 524.518, "fim": 529.495, "t": "A lâmpada pisca. E no fim da rua, uma luz de varanda acende.", "ate": 529.945}, {"k": "g13", "ini": 529.945, "fim": 533.832, "t": "Ela está parada no portão, de camisola, sem entender nada.", "ate": 534.282}, {"k": "Y1", "ini": 534.282, "fim": 536.714, "t": "Meu filho, já são sete horas?", "ate": 537.164}, {"k": "h1", "ini": 537.164, "fim": 543.595, "t": "O nome sozinho não basta. Tem que vir com uma lembrança junto. Uma só, pequena, mas verdadeira.", "ate": 544.045}, {"k": "h2", "ini": 544.045, "fim": 558.114, "t": "O Jorge volta porque você lembra que ele cantava desafinado. O Valter, porque um dia te vendeu um prego só, e não quis cobrar. A professora Inês, porque a Lia lembra que ela cheirava a giz e laranja.", "ate": 558.564}, {"k": "h3", "ini": 558.564, "fim": 564.632, "t": "Um por noite. Dois. Cinco. E a placa sobe. Quatrocentos. Quatrocentos e cinco. Quatrocentos e onze.", "ate": 565.082}, {"k": "h4", "ini": 565.082, "fim": 566.059, "t": "Falta um.", "ate": 566.509}, {"k": "h5", "ini": 566.509, "fim": 571.123, "t": "Téo. Seu irmão. E você não tem nenhuma lembrança dele pra dar.", "ate": 571.573}, {"k": "h6", "ini": 571.573, "fim": 580.186, "t": "Você revira o quarto. Cheira a camisa. Toca o violão de cinco cordas. Nada. É como tentar lembrar do sonho de outra pessoa.", "ate": 580.636}, {"k": "h7", "ini": 580.636, "fim": 585.614, "t": "E aí a Lia, que estava acordada naquela noite, puxa a sua manga.", "ate": 586.064}, {"k": "L5", "ini": 586.064, "fim": 590.314, "t": "Ele me ensinou a assobiar. Ele disse que aprendeu com você.", "ate": 590.764}, {"k": "h8", "ini": 590.764, "fim": 600.105, "t": "Três e trinta e três. Você vai até o alto-falante, com a mão tremendo. Fala o nome dele, e não fala mais nada. Você assobia.", "ate": 600.555}, {"k": "h9", "ini": 600.555, "fim": 605.532, "t": "É uma musiquinha boba, de quatro notas. Você nem sabe de onde tirou.", "ate": 605.982}, {"k": "h10", "ini": 605.982, "fim": 610.232, "t": "E no fim da rua, no escuro, alguém assobia de volta.", "ate": 610.682}, {"k": "h11", "ini": 610.682, "fim": 618.205, "t": "E volta tudo de uma vez. A bicicleta. A briga por causa do violão. O nome dele. O seu irmão.", "ate": 618.655}, {"k": "T1", "ini": 618.655, "fim": 621.814, "t": "Você deixou o café esfriar de novo, né?", "ate": 622.264}, {"k": "i1", "ini": 622.264, "fim": 633.059, "t": "De manhã, a placa diz quatrocentos e doze. Ninguém lembra direito o que aconteceu. Mas todo mundo na praça se cumprimenta pelo nome, e ninguém sabe explicar por quê.", "ate": 633.509}, {"k": "i2", "ini": 633.509, "fim": 639.577, "t": "Vira costume. Toda tarde, alto-falante, a lista inteira, um por um. E nunca mais some ninguém.", "ate": 640.027}, {"k": "i3", "ini": 640.027, "fim": 641.368, "t": "Por um mês.", "ate": 641.818}, {"k": "i4", "ini": 641.818, "fim": 651.159, "t": "Noite sessenta. Três e meia da manhã. O forno está quente, os pães estão separados, e você passa o dedo pela lista, só por costume.", "ate": 651.609}, {"k": "i5", "ini": 651.609, "fim": 653.314, "t": "Quatrocentos e onze nomes.", "ate": 653.764}, {"k": "i6", "ini": 653.764, "fim": 659.832, "t": "Você conta de novo. Quatrocentos e onze. Não falta ninguém na cidade. Falta alguém na lista.", "ate": 660.282}, {"k": "i7", "ini": 660.282, "fim": 665.623, "t": "É a lista de quem compra pão. E quem faz o pão nunca comprou.", "ate": 666.073}, {"k": "i8", "ini": 666.073, "fim": 679.777, "t": "Você tenta lembrar da última vez que alguém falou o seu nome. O Téo está viajando. O delegado encerrou o seu caso ontem. A dona Cida te chama de meu filho. A Lia te chama de moço.", "ate": 680.227}, {"k": "i9", "ini": 680.227, "fim": 683.386, "t": "E eu também não falei. A história inteira.", "ate": 683.836}, {"k": "i10", "ini": 683.836, "fim": 689.905, "t": "Três e trinta e dois. Você corre pro telefone, liga pro Téo, e chama. Chama. Chama.", "ate": 690.355}, {"k": "i11", "ini": 690.355, "fim": 691.695, "t": "A lâmpada pisca.", "ate": 692.145}, {"k": "i12", "ini": 692.145, "fim": 698.577, "t": "De manhã, a Lia entra na padaria. O pão está quente, e ela não sabe quem fez.", "ate": 699.027}, {"k": "i13", "ini": 699.027, "fim": 704.005, "t": "Em cima da mesa, na farinha, tem um recado escrito com o dedo.", "ate": 704.455}, {"k": "i14", "ini": 704.455, "fim": 708.341, "t": "Escreve o seu nome aqui embaixo. Rápido. Alguém precisa ler.", "ate": 711.7909090909087}]
+[
+{
+"k": "a1",
+"ini": 0.0,
+"fim": 6.14,
+"t": "Ontem, esta cidade tinha quatrocentos e doze habitantes. Hoje tem quatrocentos e onze.",
+"ate": 6.69
+},
+{
+"k": "a2",
+"ini": 6.69,
+"fim": 9.26,
+"t": "E ninguém percebeu. Nem o marido dela.",
+"ate": 9.71
+},
+{
+"k": "a3",
+"ini": 9.71,
+"fim": 16.96,
+"t": "Toda noite, às três e trinta e três, uma pessoa some. Some da cama, some das fotos, some da cabeça de todo mundo.",
+"ate": 17.41
+},
+{
+"k": "a4",
+"ini": 17.41,
+"fim": 18.29,
+"t": "Menos da sua.",
+"ate": 18.99
+},
+{
+"k": "a5",
+"ini": 18.99,
+"fim": 24.87,
+"t": "E daqui a vinte noites, você vai encontrar duas escovas de dente no seu banheiro. E você mora sozinho.",
+"ate": 25.87
+},
+{
+"k": "a6",
+"ini": 25.87,
+"fim": 29.67,
+"t": "Mas pra entender essa escova, você precisa voltar pra primeira noite.",
+"ate": 31.37
+},
+{
+"k": "b1",
+"ini": 31.37,
+"fim": 38.42,
+"t": "Noite um. Você é o padeiro de uma cidade pequena, dessas que têm uma placa na entrada com o número de habitantes.",
+"ate": 38.74
+},
+{
+"k": "b2",
+"ini": 38.74,
+"fim": 47.89,
+"t": "Seu trabalho é ficar acordado enquanto todo mundo dorme. Às três e meia, o forno está quente, a rua está vazia, e você separa os pães por nome.",
+"ate": 48.39
+},
+{
+"k": "b3",
+"ini": 48.39,
+"fim": 54.35,
+"t": "Três e trinta e três. A lâmpada pisca uma vez. O rádio chia. E passa.",
+"ate": 55.25
+},
+{
+"k": "b4",
+"ini": 55.25,
+"fim": 61.43,
+"t": "De manhã, sobra um pão. É o da dona Cida, que vem às sete em ponto há trinta anos.",
+"ate": 61.93
+},
+{
+"k": "b5",
+"ini": 61.93,
+"fim": 67.74,
+"t": "Você vai até a casa dela. O marido abre a porta, de pijama, e você pergunta se ela está bem.",
+"ate": 68.06
+},
+{
+"k": "X1",
+"ini": 68.06,
+"fim": 69.07,
+"t": "Que Cida?",
+"ate": 70.07
+},
+{
+"k": "b6",
+"ini": 70.07,
+"fim": 79.6,
+"t": "Ele não está brincando. Atrás dele, na parede, tem a foto do casamento. Ele está de terno, sorrindo, de braço dado com ninguém.",
+"ate": 80.6
+},
+{
+"k": "b7",
+"ini": 80.6,
+"fim": 89.52,
+"t": "E na saída da cidade, a placa diz quatrocentos e onze. A tinta está seca. Está velha. Como se sempre tivesse sido assim.",
+"ate": 90.92
+},
+{
+"k": "c1",
+"ini": 90.92,
+"fim": 100.2,
+"t": "Noite dois. Três e trinta e três, a lâmpada pisca. De manhã sobra outro pão. É o do Jorge, o carteiro.",
+"ate": 100.8
+},
+{
+"k": "c2",
+"ini": 100.8,
+"fim": 105.43,
+"t": "As cartas estão espalhadas no chão da praça, e as pessoas desviam delas sem perguntar nada.",
+"ate": 105.75
+},
+{
+"k": "c3",
+"ini": 105.75,
+"fim": 117.48,
+"t": "Noite três, o Valter, da loja de ferragens. Noite quatro, a professora Inês, e trinta crianças sentam na frente de um quadro vazio, achando que sempre foi assim.",
+"ate": 117.8
+},
+{
+"k": "c4",
+"ini": 117.8,
+"fim": 127.51,
+"t": "Você vai na delegacia. O delegado anota tudo, com o seu nome completo, e a partir desse dia passa na padaria toda tarde, só pra ver se você está bem da cabeça.",
+"ate": 127.83
+},
+{
+"k": "c5",
+"ini": 127.83,
+"fim": 131.59,
+"t": "E faz uma pergunta. Há quantas noites você não dorme?",
+"ate": 132.69
+},
+{
+"k": "c6",
+"ini": 132.69,
+"fim": 140.06,
+"t": "É aí que você entende. Você é a única pessoa da cidade que está acordada às três e trinta e três.",
+"ate": 140.76
+},
+{
+"k": "c7",
+"ini": 140.76,
+"fim": 151.28,
+"t": "Faz sentido, de um jeito horrível. É dormindo que o cérebro arruma a memória. Ele repassa o dia, guarda o que importa, e deixa o resto ir embora.",
+"ate": 151.6
+},
+{
+"k": "c8",
+"ini": 151.6,
+"fim": 153.91,
+"t": "Alguém aprendeu a mexer nessa gaveta.",
+"ate": 154.81
+},
+{
+"k": "c9",
+"ini": 154.81,
+"fim": 162.07,
+"t": "Então a regra número um é simples. Nunca, em hipótese nenhuma, durma às três e trinta e três.",
+"ate": 163.07
+},
+{
+"k": "c10",
+"ini": 163.07,
+"fim": 173.0,
+"t": "E a regra número dois é desconfiar de você mesmo. Você pega um caderno de encomendas e escreve o nome de cada pessoa que sumiu. À mão, com caneta.",
+"ate": 173.6
+},
+{
+"k": "c11",
+"ini": 173.6,
+"fim": 180.41,
+"t": "Na manhã seguinte, você mostra a página pro delegado. Ele olha, vira a folha, e diz que está em branco.",
+"ate": 181.21
+},
+{
+"k": "c12",
+"ini": 181.21,
+"fim": 187.69,
+"t": "Mas você lê. Cida. Jorge. Valter. Inês.",
+"ate": 188.89
+},
+{
+"k": "c13",
+"ini": 188.89,
+"fim": 195.87,
+"t": "E na quinta noite, às três e trinta e cinco, alguém bate no vidro da padaria. Do lado de fora tem uma criança.",
+"ate": 198.67
+},
+{
+"k": "d1",
+"ini": 198.67,
+"fim": 205.67,
+"t": "Ela tem oito anos, está de pijama e bota de chuva, e segura um caderno igual ao seu.",
+"ate": 206.17
+},
+{
+"k": "L1",
+"ini": 206.17,
+"fim": 207.91,
+"t": "Você também lembra, né?",
+"ate": 208.61
+},
+{
+"k": "d2",
+"ini": 208.61,
+"fim": 219.75,
+"t": "O nome dela é Lia. Ela tem medo de dormir, então passa a noite acordada embaixo da coberta, com uma lanterna. E foi assim que ela viu a vizinha sumir.",
+"ate": 220.07
+},
+{
+"k": "L2",
+"ini": 220.07,
+"fim": 224.51,
+"t": "Não faz barulho nenhum. É igual quando apaga a televisão.",
+"ate": 225.51
+},
+{
+"k": "d3",
+"ini": 225.51,
+"fim": 235.65,
+"t": "A partir dessa noite, vocês são dois. Ela conta as janelas da rua de cima, você conta as da rua de baixo, e de manhã vocês comparam na mesa da padaria, com pão quente.",
+"ate": 236.45
+},
+{
+"k": "d4",
+"ini": 236.45,
+"fim": 247.41,
+"t": "Noite nove. Quatrocentos e três habitantes. O ônibus não passa mais, porque o Renato, o motorista, sumiu. E ninguém lembra que existia ônibus.",
+"ate": 248.01
+},
+{
+"k": "d5",
+"ini": 248.01,
+"fim": 257.88,
+"t": "Noite onze. A farmácia está aberta, acesa, sem ninguém dentro, e as pessoas passam na frente como se fosse uma parede.",
+"ate": 258.2
+},
+{
+"k": "d6",
+"ini": 258.2,
+"fim": 265.86,
+"t": "É isso que mais assusta. Não é o sumiço. É como a cidade se fecha em volta do buraco, igual água.",
+"ate": 266.86
+},
+{
+"k": "d7",
+"ini": 266.86,
+"fim": 280.04,
+"t": "E você está cansado. Em mil novecentos e sessenta e quatro, um estudante americano ficou onze dias sem dormir. No fim, pediram pra ele fazer uma conta de cabeça, e no meio da conta ele esqueceu o que estava fazendo.",
+"ate": 280.36
+},
+{
+"k": "d8",
+"ini": 280.36,
+"fim": 287.71,
+"t": "Você não precisa chegar nisso. Você dorme de tarde, com dois despertadores. Só não pode dormir na hora errada.",
+"ate": 288.51
+},
+{
+"k": "d9",
+"ini": 288.51,
+"fim": 297.95,
+"t": "Porque existe uma coisa chamada microssono. O cérebro desliga por uns segundos, às vezes de olho aberto, e você nem fica sabendo.",
+"ate": 298.27
+},
+{
+"k": "d10",
+"ini": 298.27,
+"fim": 301.09,
+"t": "E às três e trinta e três, uns segundos bastam.",
+"ate": 302.39
+},
+{
+"k": "e1",
+"ini": 302.39,
+"fim": 311.4,
+"t": "Noite vinte. Trezentos e noventa e dois habitantes. Está chovendo, o forno está quente, e você senta num saco de farinha. Só um minuto.",
+"ate": 313.4
+},
+{
+"k": "e2",
+"ini": 313.4,
+"fim": 318.36,
+"t": "A lâmpada pisca. Você abre o olho. O relógio marca três e trinta e quatro.",
+"ate": 319.16
+},
+{
+"k": "e3",
+"ini": 319.16,
+"fim": 327.58,
+"t": "Você levanta num pulo e confere o caderno. Cida, Jorge, Valter, Inês. Você lembra de todos. Passou raspando.",
+"ate": 328.38
+},
+{
+"k": "e4",
+"ini": 328.38,
+"fim": 333.01,
+"t": "De manhã você volta pra casa, aliviado, vai escovar os dentes, e para.",
+"ate": 333.71
+},
+{
+"k": "e5",
+"ini": 333.71,
+"fim": 335.13,
+"t": "Tem duas escovas no copo.",
+"ate": 336.63
+},
+{
+"k": "e6",
+"ini": 336.63,
+"fim": 341.42,
+"t": "Você mora sozinho. Você sempre morou sozinho. Você tem certeza disso.",
+"ate": 342.22
+},
+{
+"k": "e7",
+"ini": 342.22,
+"fim": 351.56,
+"t": "Na cozinha, duas canecas, uma ainda com café. No corredor, uma porta que você jura que é um armário. Você abre, e é um quarto.",
+"ate": 351.88
+},
+{
+"k": "e8",
+"ini": 351.88,
+"fim": 360.66,
+"t": "Tem uma cama desfeita, um tênis menor que o seu, e um violão com uma corda faltando. E você não sente nada. É o quarto de um desconhecido.",
+"ate": 361.46
+},
+{
+"k": "e9",
+"ini": 361.46,
+"fim": 367.85,
+"t": "Aí você abre o caderno na última página. A letra é sua. E a tinta ainda mancha o dedo.",
+"ate": 369.15
+},
+{
+"k": "e10",
+"ini": 369.15,
+"fim": 371.66,
+"t": "Téo. Seu irmão. Não esquece.",
+"ate": 372.86
+},
+{
+"k": "e11",
+"ini": 372.86,
+"fim": 375.73,
+"t": "Você lê três vezes. Você não tem irmão.",
+"ate": 377.03
+},
+{
+"k": "e12",
+"ini": 377.03,
+"fim": 381.38,
+"t": "Se isso te deu um frio na barriga, se inscreve no canal, porque agora ficou pessoal.",
+"ate": 382.38
+},
+{
+"k": "f1",
+"ini": 382.38,
+"fim": 394.79,
+"t": "Noite vinte e um. Você abre o caderno na mesa e faz o que devia ter feito desde o começo. Para de perguntar quem sumiu, e começa a perguntar por que eles.",
+"ate": 395.11
+},
+{
+"k": "f2",
+"ini": 395.11,
+"fim": 404.46,
+"t": "A dona Cida e o marido não se falavam fazia uma semana, por causa de uma torneira. O Jorge entregava carta pra cidade inteira, e nunca recebia nenhuma.",
+"ate": 404.78
+},
+{
+"k": "f3",
+"ini": 404.78,
+"fim": 414.13,
+"t": "A professora Inês faltou dois dias, e ninguém ligou pra saber. O motorista ouvia bom dia o dia inteiro, mas ninguém dizia bom dia, Renato.",
+"ate": 414.45
+},
+{
+"k": "f4",
+"ini": 414.45,
+"fim": 416.77,
+"t": "E a Lia entende antes de você.",
+"ate": 417.27
+},
+{
+"k": "L3",
+"ini": 417.27,
+"fim": 422.73,
+"t": "Ninguém falou o nome deles. No dia que eles sumiram, ninguém falou.",
+"ate": 423.63
+},
+{
+"k": "f5",
+"ini": 423.63,
+"fim": 431.01,
+"t": "É isso. Não é sorteio. Toda noite some alguém que passou o dia inteiro sem ouvir o próprio nome.",
+"ate": 432.01
+},
+{
+"k": "f6",
+"ini": 432.01,
+"fim": 445.05,
+"t": "E o nosso nome mexe com a gente de verdade. No meio de uma festa barulhenta, com todo mundo falando junto, muita gente escuta quando alguém diz o seu nome lá do outro lado. Uma parte do cérebro nunca para de esperar por ele.",
+"ate": 445.37
+},
+{
+"k": "f7",
+"ini": 445.37,
+"fim": 450.01,
+"t": "Então você volta pra última página do caderno, e a conta chega.",
+"ate": 450.61
+},
+{
+"k": "f8",
+"ini": 450.61,
+"fim": 457.63,
+"t": "Vinte noites tentando salvar uma cidade inteira. E no dia em que o Téo sumiu, você não falou com ele.",
+"ate": 459.03
+},
+{
+"k": "g1",
+"ini": 459.03,
+"fim": 468.12,
+"t": "Noite vinte e dois. Você e a Lia pegam a lista da padaria. Ela tem o nome da cidade inteira, porque todo mundo compra pão.",
+"ate": 468.44
+},
+{
+"k": "g2",
+"ini": 468.44,
+"fim": 477.01,
+"t": "Na torre da praça tem um alto-falante velho, de avisar festa. Você liga, e ele dá um apito que acorda até cachorro.",
+"ate": 478.71
+},
+{
+"k": "g3",
+"ini": 478.71,
+"fim": 490.29,
+"t": "E vocês leem. Um por um. Adão. Alice. Antônio. Trezentos e noventa nomes.",
+"ate": 491.09
+},
+{
+"k": "g4",
+"ini": 491.09,
+"fim": 500.4,
+"t": "As pessoas saem na janela achando que vocês enlouqueceram. Mas cada uma delas, sem perceber, levanta a cabeça na hora do seu.",
+"ate": 501.2
+},
+{
+"k": "g5",
+"ini": 501.2,
+"fim": 506.48,
+"t": "Três e trinta e três. A lâmpada pisca. Você prende a respiração.",
+"ate": 508.08
+},
+{
+"k": "g6",
+"ini": 508.08,
+"fim": 508.78,
+"t": "Ninguém some.",
+"ate": 510.08
+},
+{
+"k": "g7",
+"ini": 510.08,
+"fim": 517.08,
+"t": "De manhã, pela primeira vez em três semanas, não sobra pão. A placa continua em trezentos e noventa e um.",
+"ate": 517.4
+},
+{
+"k": "g8",
+"ini": 517.4,
+"fim": 520.23,
+"t": "E aí a Lia faz a pergunta que muda tudo.",
+"ate": 520.73
+},
+{
+"k": "L4",
+"ini": 520.73,
+"fim": 523.39,
+"t": "E se a gente ler os nomes do caderno também?",
+"ate": 524.49
+},
+{
+"k": "g9",
+"ini": 524.49,
+"fim": 534.83,
+"t": "Noite vinte e três. Três e trinta e dois. Rua vazia, alto-falante ligado, e você lê a primeira linha do caderno. Cida.",
+"ate": 536.13
+},
+{
+"k": "g10",
+"ini": 536.13,
+"fim": 536.65,
+"t": "Nada.",
+"ate": 537.85
+},
+{
+"k": "g11",
+"ini": 537.85,
+"fim": 543.84,
+"t": "Cida, que vem às sete em ponto. Que pede o pão mais queimadinho, e finge que é pro marido.",
+"ate": 544.74
+},
+{
+"k": "g12",
+"ini": 544.74,
+"fim": 549.67,
+"t": "A lâmpada pisca. E no fim da rua, uma luz de varanda acende.",
+"ate": 551.07
+},
+{
+"k": "g13",
+"ini": 551.07,
+"fim": 555.54,
+"t": "Ela está parada no portão, de camisola, sem entender nada.",
+"ate": 556.14
+},
+{
+"k": "Y1",
+"ini": 556.14,
+"fim": 558.81,
+"t": "Meu filho, já são sete horas?",
+"ate": 560.01
+},
+{
+"k": "h1",
+"ini": 560.01,
+"fim": 567.66,
+"t": "O nome sozinho não basta. Tem que vir com uma lembrança junto. Uma só, pequena, mas verdadeira.",
+"ate": 567.98
+},
+{
+"k": "h2",
+"ini": 567.98,
+"fim": 581.6,
+"t": "O Jorge volta porque você lembra que ele cantava desafinado. O Valter, porque um dia te vendeu um prego só, e não quis cobrar. A professora Inês, porque a Lia lembra que ela cheirava a giz e laranja.",
+"ate": 581.92
+},
+{
+"k": "h3",
+"ini": 581.92,
+"fim": 590.26,
+"t": "Um por noite. Dois. Cinco. E a placa sobe. Quatrocentos. Quatrocentos e cinco. Quatrocentos e onze.",
+"ate": 591.16
+},
+{
+"k": "h4",
+"ini": 591.16,
+"fim": 591.9,
+"t": "Falta um.",
+"ate": 592.8
+},
+{
+"k": "h5",
+"ini": 592.8,
+"fim": 598.21,
+"t": "Téo. Seu irmão. E você não tem nenhuma lembrança dele pra dar.",
+"ate": 598.91
+},
+{
+"k": "h6",
+"ini": 598.91,
+"fim": 609.61,
+"t": "Você revira o quarto. Cheira a camisa. Toca o violão de cinco cordas. Nada. É como tentar lembrar do sonho de outra pessoa.",
+"ate": 610.41
+},
+{
+"k": "h7",
+"ini": 610.41,
+"fim": 614.5,
+"t": "E aí a Lia, que estava acordada naquela noite, puxa a sua manga.",
+"ate": 615.1
+},
+{
+"k": "L5",
+"ini": 615.1,
+"fim": 618.91,
+"t": "Ele me ensinou a assobiar. Ele disse que aprendeu com você.",
+"ate": 620.21
+},
+{
+"k": "h8",
+"ini": 620.21,
+"fim": 629.96,
+"t": "Três e trinta e três. Você vai até o alto-falante, com a mão tremendo. Fala o nome dele, e não fala mais nada. Você assobia.",
+"ate": 634.36
+},
+{
+"k": "h9",
+"ini": 634.36,
+"fim": 638.91,
+"t": "É uma musiquinha boba, de quatro notas. Você nem sabe de onde tirou.",
+"ate": 640.11
+},
+{
+"k": "h10",
+"ini": 640.11,
+"fim": 644.78,
+"t": "E no fim da rua, no escuro, alguém assobia de volta.",
+"ate": 648.78
+},
+{
+"k": "h11",
+"ini": 648.78,
+"fim": 656.87,
+"t": "E volta tudo de uma vez. A bicicleta. A briga por causa do violão. O nome dele. O seu irmão.",
+"ate": 657.57
+},
+{
+"k": "T1",
+"ini": 657.57,
+"fim": 659.89,
+"t": "Você deixou o café esfriar de novo, né?",
+"ate": 661.69
+},
+{
+"k": "i1",
+"ini": 661.69,
+"fim": 673.08,
+"t": "De manhã, a placa diz quatrocentos e doze. Ninguém lembra direito o que aconteceu. Mas todo mundo na praça se cumprimenta pelo nome, e ninguém sabe explicar por quê.",
+"ate": 673.4
+},
+{
+"k": "i2",
+"ini": 673.4,
+"fim": 680.87,
+"t": "Vira costume. Toda tarde, alto-falante, a lista inteira, um por um. E nunca mais some ninguém.",
+"ate": 681.37
+},
+{
+"k": "i3",
+"ini": 681.37,
+"fim": 682.13,
+"t": "Por um mês.",
+"ate": 683.33
+},
+{
+"k": "i4",
+"ini": 683.33,
+"fim": 692.65,
+"t": "Noite sessenta. Três e meia da manhã. O forno está quente, os pães estão separados, e você passa o dedo pela lista, só por costume.",
+"ate": 693.45
+},
+{
+"k": "i5",
+"ini": 693.45,
+"fim": 695.21,
+"t": "Quatrocentos e onze nomes.",
+"ate": 696.11
+},
+{
+"k": "i6",
+"ini": 696.11,
+"fim": 702.57,
+"t": "Você conta de novo. Quatrocentos e onze. Não falta ninguém na cidade. Falta alguém na lista.",
+"ate": 703.47
+},
+{
+"k": "i7",
+"ini": 703.47,
+"fim": 708.01,
+"t": "É a lista de quem compra pão. E quem faz o pão nunca comprou.",
+"ate": 709.11
+},
+{
+"k": "i8",
+"ini": 709.11,
+"fim": 720.75,
+"t": "Você tenta lembrar da última vez que alguém falou o seu nome. O Téo está viajando. O delegado encerrou o seu caso ontem. A dona Cida te chama de meu filho. A Lia te chama de moço.",
+"ate": 721.55
+},
+{
+"k": "i9",
+"ini": 721.55,
+"fim": 723.71,
+"t": "E eu também não falei. A história inteira.",
+"ate": 725.31
+},
+{
+"k": "i10",
+"ini": 725.31,
+"fim": 732.61,
+"t": "Três e trinta e dois. Você corre pro telefone, liga pro Téo, e chama. Chama. Chama.",
+"ate": 734.51
+},
+{
+"k": "i11",
+"ini": 734.51,
+"fim": 735.43,
+"t": "A lâmpada pisca.",
+"ate": 738.23
+},
+{
+"k": "i12",
+"ini": 738.23,
+"fim": 744.36,
+"t": "De manhã, a Lia entra na padaria. O pão está quente, e ela não sabe quem fez.",
+"ate": 745.16
+},
+{
+"k": "i13",
+"ini": 745.16,
+"fim": 749.09,
+"t": "Em cima da mesa, na farinha, tem um recado escrito com o dedo.",
+"ate": 749.99
+},
+{
+"k": "i14",
+"ini": 749.99,
+"fim": 753.4,
+"t": "Escreve o seu nome aqui embaixo. Rápido. Alguém precisa ler.",
+"ate": 758.4
+}
+]

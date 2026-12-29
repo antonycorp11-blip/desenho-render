@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: which ffmpeg || (HOMEBREW_NO_AUTO_UPDATE=1 brew install -q ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg))
       - run: |
-          mkdir -p saida pov/prova; i="${{ matrix.item }}"; p="${{ inputs.passo }}"; a=$((10#$i*p)); export LIM=6600
+          mkdir -p saida pov/prova; i="${{ matrix.item }}"; p="${{ inputs.passo }}"; a=$((10#$i*p)); export LIM=6600 CRF=20
           [ "$RUNNER_OS" = "Linux" ] && export CPU=1
           if [ "${{ inputs.modo }}" = "v" ]; then python3 pov/roda.py pagina.html "m=v&a=$a&b=$((a+p))" saida/$i.mp4
           else python3 pov/roda.py pagina.html "m=planos&a=$a&b=$((a+p))&u=${{ inputs.u }}"; mv pov/prova/*.jpg saida/; fi; ls -la saida | head
