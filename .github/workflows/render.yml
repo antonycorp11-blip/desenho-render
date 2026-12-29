@@ -1,0 +1,26 @@
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      itens: {description: "lista json", required: true}
+jobs:
+  r:
+    runs-on: macos-15
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        item: ${{ fromJson(inputs.itens) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          ls /System/Library/Fonts | grep -i "avenir" ; ls /System/Library/Fonts/Supplemental | grep -i bradley
+          ls "/Applications/Google Chrome.app" >/dev/null && which ffmpeg || HOMEBREW_NO_AUTO_UPDATE=1 brew install -q ffmpeg
+      - run: |
+          mkdir -p saida ep/prova; i="${{ matrix.item }}"
+          case $i in
+            c*) n=${i#c}; python3 ep/roda_curto.py "m=v&n=$n" saida/curto$n.mp4; cp ep/prova/cortes$n.jpg saida/ ;;
+            *) a=$((10#$i*2000)); python3 ep/roda.py "m=v&a=$a&b=$((a+2000))" saida/$i.mp4 ;;
+          esac; ls -la saida
+      - uses: actions/upload-artifact@v4
+        with: {name: "v-${{ matrix.item }}", path: saida, compression-level: 0, retention-days: 1}
