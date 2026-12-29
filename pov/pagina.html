@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf8><script type=module>
+const post=(u,b)=>fetch(u,{method:'POST',body:b}),q=new URLSearchParams(location.search);window.onerror=(a,b,l,k,e)=>post('/erro',String(e&&e.stack||a));window.onunhandledrejection=e=>post('/erro',String(e.reason&&e.reason.stack||e.reason));
+try{const P=await import('./palco.js'),F=await import('./filme.js');const m=q.get('m');
+const faz=async(t)=>{const e=F.em(t);await P.desenha(e.p,e.u,t,e.tl,e.st);P.painel(e.h);return e};const jpg=(qq,w)=>new Promise(k=>{if(!w)return P.cv.toBlob(k,'image/jpeg',qq);const c=document.createElement('canvas');c.width=w;c.height=w*9/16;const x=c.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(P.cv,0,0,c.width,c.height);c.toBlob(k,'image/jpeg',qq)});
+if(m=='q'){for(const s of q.get('t').split(',')){const t=+s;await faz(t);await post('/p/q_'+String(Math.round(t*100)).padStart(6,'0'),await jpg(.92))}}
+if(m=='planos'){const a=+(q.get('a')||0),b=+(q.get('b')||999);const U=(q.get('u')||'.55').split(',').map(Number);let i=0;for(const p of F.PLANOS){i++;if(i-1<a||i-1>=b)continue;for(const u of U){const t=p.a+(p.b-p.a)*u;try{await faz(t);await post('/p/p_'+String(i-1).padStart(3,'0')+'_'+p.x.k+'_'+p.i+(U.length>1?'_'+u*100:''),await jpg(.86,640))}catch(e){await post('/diz',p.x.k+' '+e.stack.slice(0,300))}}}}
+if(m=='v'){const a=+q.get('a'),b=+q.get('b');const t0=performance.now();for(let f=a;f<b;f++){await faz(f/24);await post('/v',await jpg(.95));if((f-a)%48==0)await post('/diz',f+' '+((performance.now()-t0)/(f-a+1)|0)+' ms')}}
+if(m=='n')await post('/diz','FIM '+F.FIM+' planos '+F.PLANOS.length);
+}catch(e){await post('/erro',String(e.stack))}await post('/fim','')</script>

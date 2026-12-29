@@ -3,24 +3,25 @@ on:
   workflow_dispatch:
     inputs:
       itens: {description: "lista json", required: true}
+      maq: {description: "maquina", required: true, default: "ubuntu-latest"}
+      modo: {description: "planos ou video", required: true, default: "v"}
+      passo: {description: "tamanho do bloco", required: true, default: "800"}
+      u: {description: "pontos", required: false, default: ".55"}
 jobs:
   r:
-    runs-on: macos-15
-    timeout-minutes: 40
+    runs-on: ${{ inputs.maq }}
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
         item: ${{ fromJson(inputs.itens) }}
     steps:
       - uses: actions/checkout@v4
+      - run: which ffmpeg || (HOMEBREW_NO_AUTO_UPDATE=1 brew install -q ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg))
       - run: |
-          ls /System/Library/Fonts | grep -i "avenir" ; ls /System/Library/Fonts/Supplemental | grep -i bradley
-          ls "/Applications/Google Chrome.app" >/dev/null && which ffmpeg || HOMEBREW_NO_AUTO_UPDATE=1 brew install -q ffmpeg
-      - run: |
-          mkdir -p saida ep/prova; i="${{ matrix.item }}"
-          case $i in
-            c*) n=${i#c}; python3 ep/roda_curto.py "m=v&n=$n" saida/curto$n.mp4; cp ep/prova/cortes$n.jpg saida/ ;;
-            *) a=$((10#$i*2000)); python3 ep/roda.py "m=v&a=$a&b=$((a+2000))" saida/$i.mp4 ;;
-          esac; ls -la saida
+          mkdir -p saida pov/prova; i="${{ matrix.item }}"; p="${{ inputs.passo }}"; a=$((10#$i*p)); export LIM=6600
+          [ "$RUNNER_OS" = "Linux" ] && export CPU=1
+          if [ "${{ inputs.modo }}" = "v" ]; then python3 pov/roda.py pagina.html "m=v&a=$a&b=$((a+p))" saida/$i.mp4
+          else python3 pov/roda.py pagina.html "m=planos&a=$a&b=$((a+p))&u=${{ inputs.u }}"; mv pov/prova/*.jpg saida/; fi; ls -la saida | head
       - uses: actions/upload-artifact@v4
-        with: {name: "v-${{ matrix.item }}", path: saida, compression-level: 0, retention-days: 1}
+        with: {name: "v-${{ matrix.item }}", path: saida, compression-level: 0, retention-days: 2}
