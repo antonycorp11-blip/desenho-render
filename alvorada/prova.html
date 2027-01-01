@@ -1,0 +1,20 @@
+<!doctype html><meta charset=utf8><script type=module>
+const post=(u,b)=>fetch(u,{method:'POST',body:b}),q=new URLSearchParams(location.search);window.onerror=(a,b,l,k,e)=>post('/erro',String(e&&e.stack||a));window.onunhandledrejection=e=>post('/erro',String(e.reason&&e.reason.stack||e.reason));
+const O=1.62,C={
+l1:{l:'lago',modo:'dia',c:[[0,O,1.5],[0,-1.5,-12]],f:62},
+l2:{l:'lago',modo:'noite',c:[[-3,1.7,-9],[1,1.2,4]],f:58,g:[{n:'nina',p:[-1.2,0,-4.5],r:3.3,emo:'feliz'},{n:'rafa',p:[3.4,0,2.2],r:3.6,emo:'feliz'},{n:'duda',p:[1.2,0,2.4],r:3.2,emo:'feliz'}]},
+l3:{l:'lago',modo:'noite',e:{sob:[0,-9.0]},c:[[0,1.7,-6.6],[0,-.4,-9.2]],f:58},
+l4:{l:'lago',modo:'cinza',e:{trilha:1,semfogo:1},c:[[-1.2,2.6,8],[-.3,0,-7]],f:55},
+l5:{l:'lago',modo:'alva',e:{aberto:1,chapeu:1,semfogo:1},c:[[0,O,2.6],[0,.4,-14]],f:60,g:[{n:'anselmo',p:[1.2,0,.6],r:2.9,emo:'triste'}]},
+v1:{l:'van',c:[[-.1,1.35,.75],[.05,1.1,-2]],f:66,g:[{n:'caio',p:[-.48,.02,-1.05],r:3.14,olha:0,c:{senta:.42}},{n:'bento',p:[.48,.02,-1.05],r:3.14,c:{senta:.42}}]},
+s1:{l:'sala',c:[[0,O,2.3],[0,1.1,-2.6]],f:64,g:[{n:'caio',p:[-1.5,0,-1.6],r:.6,emo:'bravo'},{n:'anselmo',p:[1.35,0,-1.5],r:-.5,emo:'triste'}]},
+s2:{l:'sala',e:{pc:2},c:[[-2.35,1.25,1.7],[-2.4,.95,2.5]],f:44},
+g1:{l:'galpao',c:[[0,O,1.2],[0,1.25,-2.2]],f:58},
+m1:{l:'mesa',e:{o:'mala',pag:1},c:[[.0,.85,.62],[0,.05,-.02]],f:46},
+m2:{l:'mesa',e:{pag:3},c:[[.10,.40,.22],[.09,0,.0]],f:46},
+r1:{l:'represa',c:[[.1,1.55,.4],[0,-2.2,-5]],f:62},
+r2:{l:'represa',e:{abre:.8},c:[[.1,-3.5,-7.4],[.1,-3.95,-12]],f:60},
+i1:{l:'igreja',c:[[0,2.0,2.2],[0,2.4,-8]],f:66},
+t1:{l:'torre',e:{toca:1},c:[[-.2,1.62,1.7],[.3,1.7,-1.4]],f:68,g:[{n:'nina',p:[1.0,0,-1.1],r:-.3,emo:'feliz'},{n:'rafa',p:[.2,0,-1.3],r:0,emo:'medo'}]},
+t2:{l:'torre',e:{nivel:.35,jato:1},c:[[0,1.6,-1.6],[0,1.45,2]],f:62,g:[{n:'sineiro',p:[0,0,1.6],r:3.14,emo:'triste'}]}};
+try{const P=await import('./palco.js');for(const k of q.get('k')?q.get('k').split(','):Object.keys(C)){try{const t0=performance.now();await P.desenha({...C[k]},.5,3.0,1.2,{voz:0});const c=document.createElement('canvas');c.width=640;c.height=360;c.getContext('2d').drawImage(P.cv,0,0,640,360);await post('/p/c_'+k,await new Promise(r=>c.toBlob(r,'image/jpeg',.9)));await post('/diz',k+' '+(performance.now()-t0|0))}catch(e){await post('/diz',k+' ERRO '+e.stack.slice(0,400))}}}catch(e){await post('/erro',String(e.stack))}await post('/fim','')</script>

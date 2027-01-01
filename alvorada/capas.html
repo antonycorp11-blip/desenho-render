@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf8><script type=module>
+const post=(u,b)=>fetch(u,{method:'POST',body:b});window.onerror=(a,b,l,k,e)=>post('/erro',String(e&&e.stack||a));
+try{const P=await import('./palco.js');const x=P.cv.getContext('2d');const fala=(t,X,Y,s,c,al='left',max=1200)=>{x.save();x.translate(X,Y);x.textAlign=al;x.font=`700 ${s}px Fredoka`;while(x.measureText(t).width>max){s-=2;x.font=`700 ${s}px Fredoka`}x.lineJoin='round';x.lineWidth=s*.24;x.strokeStyle='#05080f';x.strokeText(t,0,0);x.fillStyle=c;x.fillText(t,0,0);x.restore()};
+const W='#fff',Y='#ffd23f',R='#ff4a3a',g=(n,p,r,o)=>({n,p,r,...o});
+const C=[
+[{l:'lago',modo:'noite',c:[[.2,1.0,-5.5],[-.35,-.75,-7.4]],f:50,e:{semfogo:1,sob:[-.9,-7.4,3.14],maoS:1}},()=>{fala('TEM ALGUÉM',1235,150,120,W,'right',700);fala('BATENDO',1235,275,120,Y,'right',700);fala('EMBAIXO',1235,400,120,Y,'right',700);fala('DO GELO',1235,525,120,W,'right',700)}],
+[{l:'torre',c:[[-.75,1.62,-.75],[-1.35,1.66,.9]],f:46,foco:[[-1.6,2.2,-.9],[-.75,1.6,.95],0xcfe6ff,26,.6],e:{nivel:.3},g:[g('sineiro',[-.75,0,.95],3.25,{emo:'triste',c:{p:{bracoD:[-1.25,0,.05],anteD:[-.25,0,0]}}})]},()=>{fala('QUANDO O SINO',1240,150,104,W,'right',760);fala('TOCAR,',1240,265,120,W,'right',760);fala('NÃO SE',1240,480,150,Y,'right',760);fala('MEXA',1240,630,150,Y,'right',760)}],
+[{l:'lago',modo:'noite',c:[[.35,1.5,-3.35],[.18,1.42,-4.6]],f:40,foco:[[1.1,2.3,-1.6],[-.2,1.2,-4.6],0xffd2a0,13,.6],e:{sino:1},g:[g('nina',[-.15,0,-4.7],.25,{emo:'susto'})]},()=>{fala('O SINO TOCOU',640,125,128,W,'center');fala('E ELA SUMIU NO LAGO',640,690,116,Y,'center')}]];
+for(let i=0;i<C.length;i++){await P.desenha(C[i][0],.5,3.0,1.2,{voz:0});C[i][1]();await post('/p/capa_'+(i+1),await new Promise(k=>P.cv.toBlob(k,'image/jpeg',.95)))}}catch(e){await post('/erro',String(e.stack))}await post('/fim','')</script>

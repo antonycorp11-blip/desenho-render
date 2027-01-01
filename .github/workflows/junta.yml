@@ -17,12 +17,12 @@ jobs:
           gh run download "$RUN" -D b
           for x in $TROCAS; do i=${x%%:*}; r=${x##*:}; rm -rf "b/v-$i"; gh run download "$r" -n "v-$i" -D "b/v-$i"; done
           find b -name '*.mp4' | sort -t/ -k3 | sed "s#.*#file '&'#" > l.txt; cat l.txt; mkdir f
-          ffmpeg -loglevel error -y -f concat -safe 0 -i l.txt -i pov/som.m4a -map 0:v -map 1:a -c:v libx264 -preset slow -crf 20 -maxrate 3600k -bufsize 9000k -pix_fmt yuv420p -c:a copy -shortest -movflags +faststart f/HD.mp4
+          ffmpeg -loglevel error -y -f concat -safe 0 -i l.txt -i alvorada/som.m4a -map 0:v -map 1:a -c:v libx264 -preset slow -crf 20 -maxrate 3600k -bufsize 9000k -pix_fmt yuv420p -c:a copy -shortest -movflags +faststart f/HD.mp4
           T=$(ffprobe -v error -show_entries format=duration -of csv=p=0 f/HD.mp4); K=$(python3 -c "print(int(28.0*8192/$T)-100)"); echo "$T $K"
           for p in 1 2; do ffmpeg -loglevel error -y -i f/HD.mp4 -vf scale=960:-2 -c:v libx264 -preset slow -b:v ${K}k -pass $p -c:a aac -b:a 96k -movflags +faststart f/celular.mp4; done; ls -la f
           ffmpeg -hide_banner -nostats -i f/HD.mp4 -vf "blackdetect=d=0.6:pix_th=0.06,freezedetect=n=0.0004:d=2.5" -an -f null - 2>&1 | grep -E "black_|freeze_" || true
           mkdir q; ffmpeg -loglevel error -y -i f/HD.mp4 -vf "fps=1/3,scale=320:-2,tile=8x8" -q:v 4 q/f_%02d.jpg
-          for t in 233.5 586.6 588.5 590.6; do ffmpeg -loglevel error -y -ss $t -i f/HD.mp4 -frames:v 1 -q:v 3 q/z_$t.jpg; done
+          for t in 1 60 120; do ffmpeg -loglevel error -y -ss $t -i f/HD.mp4 -frames:v 1 -q:v 3 q/z_$t.jpg; done
       - uses: actions/upload-artifact@v4
         with: {name: final, path: f, retention-days: 3, compression-level: 0}
       - uses: actions/upload-artifact@v4

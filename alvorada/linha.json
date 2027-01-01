@@ -1,0 +1,527 @@
+[
+{
+"k": "a1",
+"ini": 0.0,
+"fim": 8.36,
+"t": "Tem uma trilha de pegadas na neve. Ela sai da porta da casa, entra no lago congelado, e acaba bem no meio.",
+"ate": 8.81
+},
+{
+"k": "a2",
+"ini": 8.81,
+"fim": 13.21,
+"t": "Não tem buraco. Não tem rachadura. O gelo está inteiro.",
+"ate": 13.71
+},
+{
+"k": "a3",
+"ini": 13.71,
+"fim": 16.86,
+"t": "E alguém está batendo nele, pelo lado de baixo.",
+"ate": 18.36
+},
+{
+"k": "a4",
+"ini": 18.36,
+"fim": 28.1,
+"t": "Um dia antes, você ainda está rindo. Seu nome é Lívia. São seis amigos numa van velha, uma semana de folga, e uma casa que saiu barata demais.",
+"ate": 28.5
+},
+{
+"k": "a5",
+"ini": 28.5,
+"fim": 40.03,
+"t": "O Bento achou o lugar, e não explica como. O Caio dirige cantando errado. A Duda filma tudo. O Rafa já comeu o lanche de todo mundo. E a Nina, sua melhor amiga, dorme no seu ombro.",
+"ate": 40.53
+},
+{
+"k": "a6",
+"ini": 40.53,
+"fim": 48.72,
+"t": "A casa fica sozinha na beira do lago. Quem abre a porta é o caseiro, seu Anselmo. Ele conta vocês com o dedo. Seis.",
+"ate": 49.22
+},
+{
+"k": "a7",
+"ini": 49.22,
+"fim": 54.96,
+"t": "E dá um aviso esquisito. Aqui não tem sinal, não tem vizinho, e tem uma regra só.",
+"ate": 55.46
+},
+{
+"k": "L1",
+"ini": 55.46,
+"fim": 59.59,
+"t": "Tocou o sino, parou de andar. É só isso que eu peço.",
+"ate": 60.49
+},
+{
+"k": "a8",
+"ini": 60.49,
+"fim": 66.05,
+"t": "O Rafa pergunta que sino, porque não tem igreja nenhuma ali. E o velho aponta pro lago.",
+"ate": 66.65
+},
+{
+"k": "a9",
+"ini": 66.65,
+"fim": 77.1,
+"t": "De tarde o sol bate no gelo, e você vê. Lá embaixo tem um telhado. Uma rua. A ponta de uma torre. Tem uma vila inteira afundada.",
+"ate": 78.1
+},
+{
+"k": "a10",
+"ini": 78.1,
+"fim": 85.96,
+"t": "A Nina estava pegando as malas. Ela não ouviu o aviso. Você pensa em contar, mas ela está tão feliz, que você deixa pra depois.",
+"ate": 87.26
+},
+{
+"k": "a11",
+"ini": 87.26,
+"fim": 93.21,
+"t": "De noite tem fogueira, tem música, e tem a Nina dançando em cima do lago, com um gorro vermelho.",
+"ate": 93.61
+},
+{
+"k": "L2",
+"ini": 93.61,
+"fim": 97.25,
+"t": "Vem, gente! O gelo aguenta, seus medrosos!",
+"ate": 98.15
+},
+{
+"k": "a12",
+"ini": 98.15,
+"fim": 100.64,
+"t": "Meia-noite. E o som vem de baixo.",
+"ate": 102.24
+},
+{
+"k": "a13",
+"ini": 102.24,
+"fim": 109.49,
+"t": "O gelo treme no seu pé. Todo mundo para, de susto. Só a Nina continua dançando, de fone de ouvido.",
+"ate": 110.19
+},
+{
+"k": "a14",
+"ini": 110.19,
+"fim": 114.12,
+"t": "Você pisca. E o gorro vermelho está no chão, sozinho.",
+"ate": 116.32
+},
+{
+"k": "b1",
+"ini": 116.32,
+"fim": 124.52,
+"t": "Vocês procuram a noite inteira. De manhã, só tem as pegadas dela, até o meio do lago. E depois, mais nada.",
+"ate": 125.32
+},
+{
+"k": "b2",
+"ini": 125.32,
+"fim": 133.05,
+"t": "O rádio da casa só chia. A neve fechou a estrada. Quarenta horas até o caminho abrir. E agora são cinco.",
+"ate": 133.95
+},
+{
+"k": "b3",
+"ini": 133.95,
+"fim": 140.72,
+"t": "Você é a Duda. Você filma tudo, então você repara em tudo. E tem uma coisa errada com o caseiro.",
+"ate": 141.12
+},
+{
+"k": "b4",
+"ini": 141.12,
+"fim": 148.51,
+"t": "A bota dele está molhada. Ele fala sozinho na janela. E de madrugada, ele vai pro galpão com um prato de comida.",
+"ate": 149.21
+},
+{
+"k": "b5",
+"ini": 149.21,
+"fim": 159.46,
+"t": "Você espera ele dormir, e entra. Na parede tem fotos de gente que se hospedou aqui. Uma de cada inverno. E em algumas, tem um rosto riscado.",
+"ate": 160.16
+},
+{
+"k": "b6",
+"ini": 160.16,
+"fim": 163.01,
+"t": "Em cima da mesa está o fone de ouvido da Nina.",
+"ate": 164.31
+},
+{
+"k": "b7",
+"ini": 164.31,
+"fim": 171.8,
+"t": "O Caio não quer saber de conversa. O velho jura que achou o fone no gelo, que ninguém ia acreditar nele, e pede pra vocês não saírem de noite.",
+"ate": 172.7
+},
+{
+"k": "b8",
+"ini": 172.7,
+"fim": 177.7,
+"t": "Vocês trancam ele no quarto. E com ele, trancam a única pessoa que sabia o que fazer.",
+"ate": 179.1
+},
+{
+"k": "b9",
+"ini": 179.1,
+"fim": 185.95,
+"t": "Agora você é o Caio. Segunda noite. Você entra no lago com um machado, pra abrir aquele gelo de qualquer jeito.",
+"ate": 186.55
+},
+{
+"k": "b10",
+"ini": 186.55,
+"fim": 194.37,
+"t": "Você anda, e escuta um passo. Você para, e ele para. Um passo seu, um passo dele.",
+"ate": 195.97
+},
+{
+"k": "b11",
+"ini": 195.97,
+"fim": 199.81,
+"t": "Só que não tem ninguém atrás de você. Então você aponta a luz pro chão.",
+"ate": 201.11
+},
+{
+"k": "b12",
+"ini": 201.11,
+"fim": 206.9,
+"t": "Tem um homem de cabeça pra baixo, do outro lado do gelo, com a sola do pé encostada na sua.",
+"ate": 208.3
+},
+{
+"k": "b13",
+"ini": 208.3,
+"fim": 216.01,
+"t": "Ele é enorme. Casaco comprido, barba branca de gelo, e uma corda enrolada na mão. E ele está olhando pra você.",
+"ate": 217.11
+},
+{
+"k": "b14",
+"ini": 217.11,
+"fim": 221.71,
+"t": "O sino toca. São doze batidas. E você lembra da regra.",
+"ate": 223.01
+},
+{
+"k": "b15",
+"ini": 223.01,
+"fim": 226.96,
+"t": "Não mexe. Quatro. A lanterna escorrega.",
+"ate": 228.46
+},
+{
+"k": "b15b",
+"ini": 228.46,
+"fim": 230.45,
+"t": "Sete. O gelo estala.",
+"ate": 232.15
+},
+{
+"k": "b15c",
+"ini": 232.15,
+"fim": 235.38,
+"t": "Dez. Ele encosta a mão bem embaixo do seu pé.",
+"ate": 236.28
+},
+{
+"k": "b16",
+"ini": 236.28,
+"fim": 240.67,
+"t": "Aí o Rafa vem correndo da casa, pra te ajudar. E você não pode nem gritar.",
+"ate": 241.02
+},
+{
+"k": "L3",
+"ini": 241.02,
+"fim": 244.95,
+"t": "Caio! Aguenta aí, eu tô indo!",
+"ate": 246.05
+},
+{
+"k": "b17",
+"ini": 246.05,
+"fim": 251.2,
+"t": "Doze. A neve baixa. E no lugar do Rafa, só tem um chinelo.",
+"ate": 253.4
+},
+{
+"k": "c1",
+"ini": 253.4,
+"fim": 259.13,
+"t": "Agora você é o Bento. Sobraram quatro. E você sabe uma coisa que não contou pra ninguém.",
+"ate": 259.83
+},
+{
+"k": "c2",
+"ini": 259.83,
+"fim": 268.97,
+"t": "Você não achou essa casa na internet. Ela era do seu avô. Ele era o engenheiro que fechou a represa, e afundou a vila.",
+"ate": 269.77
+},
+{
+"k": "c3",
+"ini": 269.77,
+"fim": 278.3,
+"t": "No porão tem uma mala dele. Dentro tem um mapa, uma foto da vila inteira na praça, e um caderno que ninguém da família quis ler.",
+"ate": 279.0
+},
+{
+"k": "c4",
+"ini": 279.0,
+"fim": 284.64,
+"t": "Se você mostrar, eles vão te odiar. Se você esconder, ninguém volta.",
+"ate": 286.14
+},
+{
+"k": "c5",
+"ini": 286.14,
+"fim": 289.44,
+"t": "Você lê em voz alta, e a sala fica quieta.",
+"ate": 290.04
+},
+{
+"k": "c6",
+"ini": 290.04,
+"fim": 299.17,
+"t": "A água subiu antes da hora, no meio da noite. O sineiro da igreja viu primeiro. Ele tocou o sino sem parar, até acordar a última casa.",
+"ate": 299.97
+},
+{
+"k": "c7",
+"ini": 299.97,
+"fim": 307.45,
+"t": "Todo mundo se salvou. Trezentas pessoas, subindo o morro de pijama. E lá de cima, ainda dava pra ouvir o sino.",
+"ate": 308.25
+},
+{
+"k": "c8",
+"ini": 308.25,
+"fim": 313.39,
+"t": "O seu avô sabia que ele continuava na torre. E não mandou ninguém voltar.",
+"ate": 314.79
+},
+{
+"k": "c9",
+"ini": 314.79,
+"fim": 323.45,
+"t": "Aí a Duda põe o vídeo da festa bem devagar. E vocês veem o gelo virar água, só por um segundo, e dois braços subindo.",
+"ate": 324.05
+},
+{
+"k": "c10",
+"ini": 324.05,
+"fim": 328.65,
+"t": "Eles não puxam a Nina. Eles pegam ela no colo, com cuidado.",
+"ate": 329.55
+},
+{
+"k": "c11",
+"ini": 329.55,
+"fim": 340.15,
+"t": "Ele não está caçando ninguém. Pra ele, a água ainda está subindo. Quem se mexe quando o sino toca é gente fugindo. E ele leva pro único lugar seguro que conhece.",
+"ate": 341.15
+},
+{
+"k": "c12",
+"ini": 341.15,
+"fim": 344.7,
+"t": "A torre. Se sobrou ar lá dentro, eles podem estar vivos.",
+"ate": 346.1
+},
+{
+"k": "c13",
+"ini": 346.1,
+"fim": 356.44,
+"t": "E nessa hora, no silêncio, a Lívia escuta uma batida no chão. Três rápidas, uma devagar. É assim que a Nina bate na porta dela, desde criança.",
+"ate": 358.44
+},
+{
+"k": "c14",
+"ini": 358.44,
+"fim": 369.51,
+"t": "Vocês destrancam o seu Anselmo e pedem desculpa. Ele pega uma chave na parede, e diz que tem um caminho por dentro da represa. Ele tentou ter coragem de descer ali a vida inteira.",
+"ate": 370.31
+},
+{
+"k": "c15",
+"ini": 370.31,
+"fim": 376.39,
+"t": "O prato de comida no galpão era pra foto do pai dele. O pai dele era o sineiro.",
+"ate": 378.19
+},
+{
+"k": "d1",
+"ini": 378.19,
+"fim": 388.74,
+"t": "Você é a Lívia de novo. Falta uma hora pro sol. São duzentos degraus pra baixo, por dentro do concreto, com a parede chorando água gelada.",
+"ate": 389.34
+},
+{
+"k": "d2",
+"ini": 389.34,
+"fim": 396.39,
+"t": "No fim tem uma porta redonda de ferro. Atrás dela, um túnel antigo, que sai embaixo da igreja.",
+"ate": 396.99
+},
+{
+"k": "d3",
+"ini": 396.99,
+"fim": 404.04,
+"t": "A água bate no joelho, depois na cintura. O Caio fica segurando a porta, porque se ela fechar, ninguém volta.",
+"ate": 404.84
+},
+{
+"k": "d4",
+"ini": 404.84,
+"fim": 413.99,
+"t": "E você entra numa igreja debaixo de um lago. Os bancos boiam devagar. Lá em cima, o gelo brilha, igual a um céu.",
+"ate": 414.99
+},
+{
+"k": "d5",
+"ini": 414.99,
+"fim": 420.47,
+"t": "Você sobe a escada da torre, e escuta. Três rápidas, uma devagar.",
+"ate": 422.87
+},
+{
+"k": "d6",
+"ini": 422.87,
+"fim": 429.99,
+"t": "A Nina está viva. E o Rafa está do lado dela, tremendo, enrolado num casaco velho que não é de nenhum dos dois.",
+"ate": 430.69
+},
+{
+"k": "L4",
+"ini": 430.69,
+"fim": 432.14,
+"t": "Eu sabia que você ia ouvir.",
+"ate": 433.54
+},
+{
+"k": "d7",
+"ini": 433.54,
+"fim": 440.79,
+"t": "Ela pergunta se tinha um jeito de saber. E você conta do aviso que não deu. Ela segura a sua mão, e não solta.",
+"ate": 442.19
+},
+{
+"k": "d8",
+"ini": 442.19,
+"fim": 449.57,
+"t": "Aí a corda do sino estica sozinha. A água sobe um degrau. E ele aparece na porta, tapando a única saída.",
+"ate": 450.47
+},
+{
+"k": "d9",
+"ini": 450.47,
+"fim": 453.65,
+"t": "Ele estende a mão pra você também. Ele quer te salvar.",
+"ate": 454.75
+},
+{
+"k": "d10",
+"ini": 454.75,
+"fim": 463.33,
+"t": "No caderno do avô tinha uma linha que você decorou. Sino rápido é perigo. Três toques lentos, a vila está salva.",
+"ate": 464.03
+},
+{
+"k": "d11",
+"ini": 464.03,
+"fim": 468.25,
+"t": "Ninguém nunca deu os três toques. Ele está esperando faz sessenta anos.",
+"ate": 469.25
+},
+{
+"k": "d12",
+"ini": 469.25,
+"fim": 472.42,
+"t": "Você pula na corda com o corpo inteiro. Um.",
+"ate": 474.42
+},
+{
+"k": "d13",
+"ini": 474.42,
+"fim": 477.91,
+"t": "A parede racha, e o lago começa a entrar. Dois.",
+"ate": 479.71
+},
+{
+"k": "d14",
+"ini": 479.71,
+"fim": 486.81,
+"t": "Falta força. E uma mão gelada, enorme, segura a corda em cima da sua. E puxa junto.",
+"ate": 487.91
+},
+{
+"k": "d15",
+"ini": 487.91,
+"fim": 488.4,
+"t": "Três.",
+"ate": 491.2
+},
+{
+"k": "d16",
+"ini": 491.2,
+"fim": 498.45,
+"t": "Ele olha pra cima, como quem escuta trezentas pessoas respirando. Tira o chapéu. E solta a corda.",
+"ate": 500.65
+},
+{
+"k": "e1",
+"ini": 500.65,
+"fim": 507.6,
+"t": "Vocês correm. Túnel, água, porta. O Caio puxa um por um, e a roda de ferro gira no último segundo.",
+"ate": 508.9
+},
+{
+"k": "e2",
+"ini": 508.9,
+"fim": 518.34,
+"t": "Quando vocês saem na neve, está amanhecendo. E o lago inteiro se abre, de uma margem até a outra, com um barulho que parece um suspiro.",
+"ate": 519.84
+},
+{
+"k": "e3",
+"ini": 519.84,
+"fim": 525.83,
+"t": "O seu Anselmo conta vocês com o dedo, igual no primeiro dia. Seis. E começa a chorar.",
+"ate": 527.23
+},
+{
+"k": "e4",
+"ini": 527.23,
+"fim": 535.06,
+"t": "Na água, bem devagar, vem boiando um chapéu. Ele pega, sacode, e coloca na cabeça.",
+"ate": 536.66
+},
+{
+"k": "e5",
+"ini": 536.66,
+"fim": 545.32,
+"t": "A estrada abriu. Vocês entram na van, e ninguém fala nada. Aí a Duda dá play no vídeo da festa, pra ver a Nina dançando.",
+"ate": 546.12
+},
+{
+"k": "e6",
+"ini": 546.12,
+"fim": 551.72,
+"t": "E conta de novo. Na beira da fogueira, naquela noite, tem sete.",
+"ate": 554.32
+},
+{
+"k": "e7",
+"ini": 554.32,
+"fim": 560.33,
+"t": "Se você estivesse naquele lago, e o sino tocasse, você parava, ou corria?",
+"ate": 563.93
+}
+]
